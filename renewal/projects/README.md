@@ -2,7 +2,7 @@
 
 공개 가능한 자료만 연도와 프로젝트 이름으로 구분합니다. 예를 들어 2026/sample/ 아래에 cover.webp와 demo/index.html을 둡니다. 이미지는 가로형을 권장합니다.
 
-catalog.js의 projects 배열에 다음 형식으로 추가합니다. 경로는 renewal/index.html 기준입니다.
+catalog.js의 projects 배열에 다음 형식으로 추가합니다. 메인 페이지는 루트 index.html이며 자료 경로는 renewal/ 폴더 기준입니다.
 
 ```js
 {

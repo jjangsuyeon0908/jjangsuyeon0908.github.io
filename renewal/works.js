@@ -1,4 +1,5 @@
 (()=>{
+  const assetBase = new URL('.',document.currentScript.src);
   const works = document.querySelector('#works');
   const deck = works.querySelector('.deck');
   const modal = document.querySelector('dialog');
@@ -21,7 +22,7 @@
     if(p.cover){
       const img = element('img');
       img.alt = '';
-      img.src = p.cover;
+      img.src = new URL(p.cover,assetBase).href;
       box.append(img);
     }else{
       box.classList.add(p.design || 'forma');
@@ -38,7 +39,7 @@
     for(const [name,url] of [['사이트 보기 ↗',p.siteUrl],['데모 보기 ↗',p.demoUrl]]){
       if(!url || !/^(https:\/\/|projects\/)/.test(url)) continue;
       const link = element('a',name);
-      link.href=url;
+      link.href=new URL(url,assetBase).href;
       link.target='_blank';
       link.rel='noopener';
       detail.append(link);
