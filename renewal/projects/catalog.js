@@ -1,5 +1,10 @@
 // 공개 가능한 작업물만 추가하세요. 배열 순서대로 대표 작업을 소개합니다.
 const projects = [
+  { title:'Pinky House', year:2026, category:'Interaction', featured:true, published:true,
+    role:'개인 프로젝트', skills:['JavaScript','GSAP','Canvas','Web Audio','LocalStorage'],
+    cover:'../side-projects/pinky-house/images/house.webp',
+    siteUrl:'../side-projects/pinky-house/index.html',
+    summary:'패션 인형 로지와 함께 세 개의 방을 탐험하는 다이어리입니다. 거실에서 곰인형을 안고, 침실에서 옷을 고른 뒤 다락방에서 사진과 스티커로 하루를 기록해 보세요.' },
   { title:'Forma', category:'Website', demo:true, featured:true, published:true,
     design:'forma', summary:'미술관의 전시와 관람 정보를 소개하는 반응형 웹사이트 시안입니다. 건축물의 선과 영문 타이포그래피를 중심으로 구성했습니다.' },
   { title:'Pulse', category:'Interaction', demo:true, featured:true, published:true,

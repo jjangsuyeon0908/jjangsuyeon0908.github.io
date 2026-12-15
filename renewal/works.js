@@ -37,7 +37,7 @@
     detail.replaceChildren(visual(p),element('div',label(p)),title,element('p',p.summary));
     if(p.skills?.length) detail.append(element('p',p.skills.join(' · ')));
     for(const [name,url] of [['사이트 보기 ↗',p.siteUrl],['데모 보기 ↗',p.demoUrl]]){
-      if(!url || !/^(https:\/\/|projects\/)/.test(url)) continue;
+      if(!url || !/^(https:\/\/|projects\/|\.\.\/side-projects\/)/.test(url)) continue;
       const link = element('a',name);
       link.href=new URL(url,assetBase).href;
       link.target='_blank';

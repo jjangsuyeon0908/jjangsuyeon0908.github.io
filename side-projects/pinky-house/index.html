@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pinky House — 로지의 작은 하루</title>
+<link rel="stylesheet" href="house.css">
+<link rel="stylesheet" href="rosy.css">
+<script defer src="../../js/gsap.min.js"></script>
+<script defer src="house.js"></script>
+<script defer src="rosy.js"></script>
+<script defer src="diary.js"></script>
+</head>
+<body>
+<main>
+ <div class="mobile"><h1>Pinky House</h1><button data-action="music">♫</button><button data-action="help">?</button></div>
+ <div id="stage" tabindex="-1" aria-label="핑키 하우스">
+   <img id="scene" src="images/house.webp" alt="핑크빛 인형의 집">
+   <div id="sky" aria-hidden="true"></div>
+   <div id="spots"></div>
+   <div id="actor"><button id="rosy" aria-label="로지와 인사하기" data-action="wave"><span class="sprite"></span></button></div>
+   <div id="message" role="status"></div>
+ </div>
+ <aside><span id="hint" aria-live="polite"></span><div id="actions"></div></aside>
+ <nav aria-label="인형의 집 도구">
+   <button data-action="open">⌂ 집</button>
+   <button data-action="light" id="day">☾ 밤</button>
+   <button data-action="photo">사진 찍기</button>
+   <button data-action="book">다이어리</button>
+ </nav>
+</main>
+<div id="loader"><h1>Pinky House</h1><div id="hearts">♡ ♡ ♡ ♡ ♡</div></div>
+<dialog id="wardrobe">
+ <header><h2>Rosy’s closet</h2><form method="dialog"><button aria-label="옷장 닫기">×</button></form></header>
+ <div class="fitting"><div id="preview" class="sprite"></div><div id="looks"></div></div>
+ <div class="options"><label>헤어 <select id="hair"><option>샴페인</option><option>브라운</option><option>로즈</option></select></label>
+ <label>립 <select id="lip"><option>피치</option><option>체리</option><option>모브</option></select></label>
+ <label>장식 <select id="pin"><option>리본</option><option>꽃</option><option>왕관</option></select></label></div>
+ <footer><button id="random">랜덤 코디</button><button id="wear">이대로 입기 ♡</button></footer>
+</dialog>
+<dialog id="book" aria-label="다이어리">
+ <header><h2>Dear Diary</h2><button id="close" aria-label="닫기">×</button></header>
+ <div class="options">
+ <input type="date" aria-label="날짜" id="date">
+ <select id="font" aria-label="글씨체"><option>기본</option><option>손글씨</option><option>명조</option></select>
+ <input id="ink" type="color" aria-label="잉크" value="#98294c">
+ <select id="paper" aria-label="속지"><option>도트</option><option>핑크</option><option>라벤더</option></select>
+ </div>
+ <div id="page">
+   <textarea id="note" aria-label="일기" maxlength="400" placeholder="오늘의 이야기를 적어 보세요…"></textarea>
+   <div id="stickers"></div>
+ </div>
+ <div id="palette" aria-label="스티커와 사진"></div>
+ <div id="tools" hidden><button id="minus" aria-label="작게">−</button><button id="plus" aria-label="크게">＋</button><button id="rotate">회전</button><button id="remove">떼기</button></div>
+ <p>사진이나 스티커를 눌러 붙이고, 끌어서 옮겨 보세요.</p>
+ <footer><span id="status" role="status"></span><button id="download">PNG</button><button id="save">저장 ♡</button></footer>
+</dialog>
+</body>
+</html>
